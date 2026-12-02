@@ -211,7 +211,7 @@ if make -j$numjobs -C "$builddir"; then
     fi
 
     # Run the built utility with the given arguments and options.
-    "$utility" $arguments $option $extraopts
+    "$utility" $arguments $options $extraopts
 
     # Clean up.
     rm -rf .gnuastro

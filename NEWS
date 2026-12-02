@@ -152,6 +152,11 @@ See the end of the file for license conditions.
     in Gnuastro's common configuration file since they are used in many
     programs. Implemented by Giacomo Lorenzetti.
 
+*** Query
+
+  --dataset=dr4 added for the 'gaia' database (containing ESA's GAIA Data
+    Release 4).
+
 *** Warp
 
   - WCS-based warps: measuring pixel coverage of the input and warped pixel
